@@ -20,13 +20,14 @@
 
 | 项目 | 说明 | Star |
 | --- | --- | --- |
-| [ai-minigame-publisher](https://github.com/paipiange2/ai-minigame-publisher) | AI 小游戏发布工具（JavaScript） | 248 |
-| [gongzuotai](https://github.com/paipiange2/gongzuotai) | 拍片哥工作台（TypeScript） | 11 |
-| [nvzhuang](https://github.com/paipiange2/nvzhuang) | 免费开源 AI 换装 / 服装参考图库（纯前端，支持本地与 ComfyUI） | 9 |
-| [motion-prompt-zh](https://github.com/paipiange2/motion-prompt-zh) | 中文动作 / 视频提示词资源 | 6 |
-| [ai-pose-gallery-zh](https://github.com/paipiange2/ai-pose-gallery-zh) | AI 姿势参考图库与生图工具 | — |
+| [easygame](https://github.com/paipiange2/easygame) | 拍片哥 EasyGame（原 ai-minigame-publisher）— AI 小游戏多平台一键发布与可视化工作台 | 589 |
+| [uncensored-nsfw-ai-zh](https://github.com/paipiange2/uncensored-nsfw-ai-zh) | 无审查 AI 工具导航 · 八语开源版（18+） | 42 |
+| [gongzuotai](https://github.com/paipiange2/gongzuotai) | 拍片哥工作台（TypeScript） | 28 |
+| [nvzhuang](https://github.com/paipiange2/nvzhuang) | 免费开源 AI 换装 / 服装参考图库（纯前端，支持本地与 ComfyUI） | 16 |
+| [motion-prompt-zh](https://github.com/paipiange2/motion-prompt-zh) | 中文动作 / 视频提示词资源 | 13 |
+| [ai-pose-gallery-zh](https://github.com/paipiange2/ai-pose-gallery-zh) | AI 姿势参考图库与生图工具 | 1 |
 
-截至 2026-12-28，本账号公开仓库 103 个，累计 301 Star（数据随仓库变动，最新以 GitHub 主页与 [paipiange.com/about/paipiange/](https://paipiange.com/about/paipiange/) 为准）。
+截至 2027-01-01，本账号公开仓库 144 个，累计 700 Star（数据随仓库变动，最新以 GitHub 主页与 [paipiange.com/about/paipiange/](https://paipiange.com/about/paipiange/) 为准）。
 
 ## 在找什么
 
